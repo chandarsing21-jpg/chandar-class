@@ -1,0 +1,19 @@
+section div {
+    padding: 10px;
+    margin: 150px;
+    height: 100px;
+    background-color: black;
+    font-size: 50px;
+    color: blue;
+}
+.a {
+    background-color: aqua;
+}
+.b{
+    background-color: black;
+}
+.c{
+    background-color: blueviolet;
+}
+section{
+    height:
